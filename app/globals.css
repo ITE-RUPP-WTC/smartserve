@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* SmartServe brand palette */
+  --color-brand-50: #f0f5ff;
+  --color-brand-100: #d6e4ff;
+  --color-brand-200: #adc6ff;
+  --color-brand-300: #85a5ff;
+  --color-brand-400: #597ef7;
+  --color-brand-500: #2f54eb;
+  --color-brand-600: #2145c9;
+  --color-brand-700: #1a37a3;
+  --color-brand-800: #14297a;
+  --color-brand-900: #0f1e57;
+}
+
+body {
+  background: #ffffff;
+  color: #0f172a;
+}
